@@ -565,13 +565,13 @@ function startStreak() {
 // The final quiz: [question, right, wrong, wrong, wrong, explanation]
 // =====================================================================================
 const BANK = [
-  ['Vilket tal är samma sannolikhet som 3/4?', '0,75 = 75 %', '0,34 = 34 %', '0,7 = 70 %', '0,43 = 43 %', '3/4 = 3 ÷ 4 = 0,75, och 0,75 = 75 hundradelar = 75 %.'],
+  ['Vilket tal anger samma sannolikhet som 3/4?', '0,75 = 75 %', '0,34 = 34 %', '0,7 = 70 %', '0,43 = 43 %', '3/4 = 3 ÷ 4 = 0,75, och 0,75 = 75 hundradelar = 75 %.'],
   ['Vilken sannolikhet är störst?', '2/5', '0,35', '30 %', '1/4', '2/5 = 0,4. De andra: 0,35, 0,30 och 0,25.'],
   ['Skriv 0,05 i procent.', '5 %', '0,05 %', '50 %', '0,5 %', '0,05 = 5 hundradelar = 5 %.'],
   ['En händelse har sannolikheten 0. Vad betyder det?', 'Den är omöjlig', 'Den är säker', 'Den händer varannan gång', 'Den har inte hänt än', 'P = 0 är omöjligt, P = 1 är säkert. Allt annat ligger mellan.'],
   ['Chansen att vinna är 0,2. Hur stor är chansen att inte vinna?', '0,8', '0,2', '0,02', '1,2', 'Komplementhändelse: 1 − 0,2 = 0,8.'],
   ['Du kastar en tärning 600 gånger. Ungefär hur många sexor väntar du dig?', 'Ungefär 100', 'Exakt 100', 'Ungefär 60', 'Ungefär 300', '600 · 1/6 = 100. Ungefär – inte exakt, slumpen varierar.'],
-  ['Hur många utfall finns när man kastar två tärningar?', '36', '12', '11', '6', 'Varje av 6 utfall på den första kan kombineras med 6 på den andra: 6 · 6 = 36.'],
+  ['Hur många utfall finns när man kastar två tärningar?', '36', '12', '11', '6', 'Vart och ett av de 6 utfallen på den första kan kombineras med 6 på den andra: 6 · 6 = 36.'],
   ['Vilken summa är vanligast med två tärningar?', '7', '12', '6 och 8 lika vanliga, mer än 7', 'Alla summor är lika vanliga', '7 kan bildas på 6 sätt (1+6, 2+5, 3+4, 4+3, 5+2, 6+1) – fler än någon annan summa.'],
   ['Hur stor är chansen för summan 2 med två tärningar?', '1/36', '1/12', '2/36', '1/11', 'Bara 1+1 ger summan 2: 1 av 36 utfall.'],
   ['Du kastar ett mynt två gånger. Hur stor är chansen för två krona?', '1/4', '1/2', '2/4', '1/3', 'Utfall: KK, KL, LK, LL. Ett av fyra. Eller: 1/2 · 1/2 = 1/4.'],
